@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.andriykrav.com"><img src="https://img.shields.io/badge/Portfolio-11407a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.andriykrav.com"><img src="https://img.shields.io/badge/Portfolio-11407a?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/andriy-kravchenko-b5b0ba354"><img src="https://img.shields.io/badge/LinkedIn-11407a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ak@andriykrav.com"><img src="https://img.shields.io/badge/Email-11407a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://www.andriykrav.com/cv/Andriy_Kravchenko_CV.pdf"><img src="https://img.shields.io/badge/CV-11407a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
+  <a href="mailto:ak@andriykrav.com"><img src="https://img.shields.io/badge/Email-11407a?style=for-the-badge" alt="Email"></a>
+  <a href="https://www.andriykrav.com/cv/Andriy_Kravchenko_CV.pdf"><img src="https://img.shields.io/badge/CV-11407a?style=for-the-badge" alt="CV"></a>
 </p>
 
 Hi, I'm **Andriy**, an engineering student (M.A.I.) at **Trinity College Dublin**. I like building things that people need, across mechanical systems, electronics and software.
