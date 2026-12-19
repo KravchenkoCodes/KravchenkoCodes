@@ -1,34 +1,29 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/intro-light.svg">
-    <img src="assets/intro-dark.svg" alt="Terminal animation: Andriy Kravchenko, engineering student at Trinity College Dublin, chasing a feeling of Fernweh. Now: an emergency brake for a driverless race car." width="100%">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-dark.svg" alt="Engineering drawing of a brake disc and caliper. Andriy Kravchenko, engineering student at Trinity College Dublin, chasing a feeling of Fernweh." width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/KravchenkoCodes?tab=repositories"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/KravchenkoCodes/KravchenkoCodes/main/stats/repo-views.json&labelColor=30363d" alt="Repo views"></a>
-  <a href="https://www.andriykrav.com"><img src="https://img.shields.io/badge/portfolio-andriykrav.com-1f6feb?labelColor=30363d" alt="Portfolio"></a>
-  <a href="https://github.com/KravchenkoCodes/margin"><img src="https://img.shields.io/badge/project-Margin-1f6feb?labelColor=30363d" alt="Margin"></a>
-  <a href="https://www.linkedin.com/in/andriy-kravchenko-b5b0ba354"><img src="https://img.shields.io/badge/linkedin-andriy--kravchenko-238636?labelColor=30363d" alt="Andriy on LinkedIn"></a>
-  <a href="mailto:ak@andriykrav.com"><img src="https://img.shields.io/badge/email-ak%40andriykrav.com-238636?labelColor=30363d" alt="Email Andriy"></a>
+  <a href="https://www.andriykrav.com"><img src="https://img.shields.io/badge/Portfolio-11407a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/andriy-kravchenko-b5b0ba354"><img src="https://img.shields.io/badge/LinkedIn-11407a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ak@andriykrav.com"><img src="https://img.shields.io/badge/Email-11407a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://www.andriykrav.com/cv/Andriy_Kravchenko_CV.pdf"><img src="https://img.shields.io/badge/CV-11407a?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"></a>
 </p>
 
 Hi, I'm **Andriy**, an engineering student (M.A.I.) at **Trinity College Dublin**. I like building things that people need, across mechanical systems, electronics and software.
 
-### what I'm building
+## Bill of projects
 
-**[01 / Emergency Braking System](https://www.andriykrav.com)** <- Current
-*How does a driverless race car stop itself, every single time?*
-Braking calculations, pneumatics and packaging for Formula Trinity's entry at Formula Student UK 2027.
+| Item | Project | The question it answers | Status |
+|:---:|---|---|---|
+| 01 | **Emergency Braking System**<br><sub>Formula Trinity</sub> | *How does a driverless race car stop itself, every single time?* | In design |
+| 02 | **[Margin](https://github.com/KravchenkoCodes/margin)**<br><sub>Notes + spaced repetition</sub> | *What if handwritten notes could explain themselves, then quiz you?* | Prototype |
+| 03 | **[Eng Exams](https://exams.andriykrav.com)**<br><sub>Past-paper index</sub> | *Why is finding a past paper harder than sitting it?* | Live |
 
-**[02 / Margin](https://github.com/KravchenkoCodes/margin)**
-*What if your handwritten notes could explain themselves, then quiz you?*
-Pen notes with maths, Claude explanations, and spaced repetition for STEM.
+## Notes
 
-**[03 / Eng Exams](https://exams.andriykrav.com)**
-*Why is finding a past paper harder than sitting it?*
-A student-run index of TCD Engineering exam papers, by year, stream and module.
-
-### on the side
-
-`Formula Trinity` · `Formula Student UK '27` · `Homelab` · [`CV`](https://www.andriykrav.com/cv/Andriy_Kravchenko_CV.pdf)
+1. Mechatronics engineer at Formula Trinity, building towards Formula Student UK 2027.
+2. I run a homelab and build the tools I wish already existed.
+3. All dimensions in mm. Do not scale drawing.

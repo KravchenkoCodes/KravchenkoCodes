@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+<title id="t">Andriy Kravchenko</title>
+<desc id="d">Engineering drawing of a brake disc and caliper. Andriy Kravchenko, engineering student at Trinity College Dublin, chasing a feeling of Fernweh. Title block: Formula Trinity, emergency brake, in design, 0 repo views.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f9fc"/><stop offset="1" stop-color="#eef3f9"/></linearGradient>
+  <pattern id="g1" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="rgba(17,64,122,0.05)"/></pattern>
+  <pattern id="g2" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="url(#g1)"/><path d="M50 0H0V50" fill="none" stroke="rgba(17,64,122,0.10)"/></pattern>
+  <marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="rgba(17,64,122,0.6)"/></marker>
+</defs>
+<style>
+  text{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#11407a}
+  .mono,.lbl,.val,.dimt{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+  .lbl{font-size:10px;fill:rgba(17,64,122,0.6);letter-spacing:1px}
+  .val{font-size:15px;letter-spacing:.5px}
+  .dimt{font-size:14px;fill:rgba(17,64,122,0.6)}
+  .ln{fill:none;stroke:#11407a;stroke-width:2;stroke-linejoin:round}
+  .th{fill:none;stroke:rgba(17,64,122,0.3);stroke-width:1}
+  .cl{fill:none;stroke:rgba(17,64,122,0.3);stroke-width:1;stroke-dasharray:18 4 3 4}
+  .d{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s ease-in-out forwards}
+  .f{opacity:0;animation:fade .6s ease forwards}
+  .spin{transform-origin:215px 195px;animation:spin 40s linear infinite}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes fade{to{opacity:1}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.d{stroke-dashoffset:0}.f{opacity:1}}
+</style>
+<rect width="1200" height="400" rx="10" fill="url(#bg)"/>
+<rect width="1200" height="400" rx="10" fill="url(#g2)"/>
+<g class="ln"><rect x="14" y="14" width="1172" height="372" pathLength="1" class="d" style="animation-delay:0s;animation-duration:1.2s"/></g>
+
+<g class="f" style="animation-delay:0.3s">
+  <path class="cl" d="M55 195H375"/>
+  <path class="cl" d="M215 35V355"/>
+</g>
+<g class="ln">
+  <circle cx="215" cy="195" r="130" pathLength="1" class="d" style="animation-delay:0.4s;animation-duration:1.1s"/>
+  <circle cx="215" cy="195" r="78" pathLength="1" class="d" style="animation-delay:0.7s;animation-duration:0.9s"/>
+  <circle cx="215" cy="195" r="58" pathLength="1" class="d" style="animation-delay:0.9s;animation-duration:0.9s"/>
+  <circle cx="215" cy="195" r="22" pathLength="1" class="d" style="animation-delay:1.1s;animation-duration:0.6s"/>
+</g>
+<g class="spin"><g class="ln f" style="animation-delay:1.4s;stroke-width:1.5"><circle cx="311" cy="195" r="4"/><circle cx="327.27" cy="214.8" r="4"/><circle cx="305.21" cy="227.83" r="4"/><circle cx="313.73" cy="252" r="4"/><circle cx="288.54" cy="256.71" r="4"/><circle cx="288.28" cy="282.33" r="4"/><circle cx="263" cy="278.14" r="4"/><circle cx="253.99" cy="302.12" r="4"/><circle cx="231.67" cy="289.54" r="4"/><circle cx="215" cy="309" r="4"/><circle cx="198.33" cy="289.54" r="4"/><circle cx="176.01" cy="302.12" r="4"/><circle cx="167" cy="278.14" r="4"/><circle cx="141.72" cy="282.33" r="4"/><circle cx="141.46" cy="256.71" r="4"/><circle cx="116.27" cy="252" r="4"/><circle cx="124.79" cy="227.83" r="4"/><circle cx="102.73" cy="214.8" r="4"/><circle cx="119" cy="195" r="4"/><circle cx="102.73" cy="175.2" r="4"/><circle cx="124.79" cy="162.17" r="4"/><circle cx="116.27" cy="138" r="4"/><circle cx="141.46" cy="133.29" r="4"/><circle cx="141.72" cy="107.67" r="4"/><circle cx="167" cy="111.86" r="4"/><circle cx="176.01" cy="87.88" r="4"/><circle cx="198.33" cy="100.46" r="4"/><circle cx="215" cy="81" r="4"/><circle cx="231.67" cy="100.46" r="4"/><circle cx="253.99" cy="87.88" r="4"/><circle cx="263" cy="111.86" r="4"/><circle cx="288.28" cy="107.67" r="4"/><circle cx="288.54" cy="133.29" r="4"/><circle cx="313.73" cy="138" r="4"/><circle cx="305.21" cy="162.17" r="4"/><circle cx="327.27" cy="175.2" r="4"/><circle cx="215" cy="155" r="7"/><circle cx="253.04" cy="182.64" r="7"/><circle cx="238.51" cy="227.36" r="7"/><circle cx="191.49" cy="227.36" r="7"/><circle cx="176.96" cy="182.64" r="7"/></g></g>
+<g class="ln" style="stroke:#0969da">
+  <path fill="url(#bg)" d="M283.54,66.09 A146,146 0 0 1 356.66,159.68 L282.92,178.07 A70,70 0 0 0 247.86,133.19 Z" pathLength="1" class="d" style="animation-delay:1.6s;animation-duration:1s"/>
+  <path d="M287.7,87.23 A130,130 0 0 1 337.16,150.54 L295.81,165.59 A86,86 0 0 0 263.09,123.7 Z" pathLength="1" class="d" style="animation-delay:1.9s;animation-duration:0.8s"/>
+</g>
+
+<g class="f" style="animation-delay:2.3s">
+  <path class="th" d="M85 201V377M345 201V377"/>
+  <path class="th" style="stroke:rgba(17,64,122,0.6)" d="M87 369H343" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="215" y="363" text-anchor="middle" class="dimt">Ø260</text>
+  <path class="th" style="stroke:rgba(17,64,122,0.6)" d="M325.32 108.81L410 44H520"/>
+  <text x="416" y="38" class="dimt">EBS CALIPER ASSY</text>
+</g>
+
+<g class="f" style="animation-delay:1s"><text x="440" y="150" style="font-size:54px;font-weight:700;letter-spacing:3px">ANDRIY KRAVCHENKO</text></g>
+<g class="f" style="animation-delay:1.5s"><text x="442" y="190" class="mono" style="font-size:17px;letter-spacing:2px;fill:rgba(17,64,122,0.6)">ENGINEERING STUDENT · TRINITY COLLEGE DUBLIN</text></g>
+<g class="f" style="animation-delay:2s"><text x="442" y="236" style="font-size:24px">Chasing a feeling of <tspan style="font-style:italic;fill:#0969da">Fernweh</tspan>.</text></g>
+
+<g class="ln" style="stroke-width:1.5"><rect x="690" y="290" width="486" height="84" pathLength="1" class="d" style="animation-delay:2.5s;animation-duration:0.6s"/><path d="M690 332H1176" pathLength="1" class="d" style="animation-delay:2.6s;animation-duration:0.6s"/><path d="M890 290V374" pathLength="1" class="d" style="animation-delay:2.7s;animation-duration:0.6s"/><path d="M1080 290V374" pathLength="1" class="d" style="animation-delay:2.8s;animation-duration:0.6s"/></g>
+<g class="f" style="animation-delay:3s"><text x="700" y="304" class="lbl">DRAWN BY</text><text x="700" y="324" class="val">A. KRAVCHENKO</text><text x="900" y="304" class="lbl">TEAM</text><text x="900" y="324" class="val">FORMULA TRINITY</text><text x="1090" y="304" class="lbl">SHEET</text><text x="1090" y="324" class="val">1 OF 1</text><text x="700" y="346" class="lbl">PROJECT</text><text x="700" y="366" class="val">EMERGENCY BRAKE</text><text x="900" y="346" class="lbl">STATUS</text><text x="900" y="366" class="val">IN DESIGN</text><text x="1090" y="346" class="lbl">VIEWS</text><text x="1090" y="366" class="val">0</text></g>
+</svg>
